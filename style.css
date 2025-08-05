@@ -1,0 +1,204 @@
+*{
+        margin: 0;
+    padding: 0;
+    text-decoration: none;
+    cursor: pointer;
+    outline: none;
+}
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgb(120, 120, 156);
+    padding: 10px 20px 10px 20px ;
+    position: sticky;
+}
+.dash{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+}
+.search{
+    display: ;
+}
+.input0{
+    padding: 5px 30px 5px 15px;
+    border: none;
+    border-radius: 5px;
+    border-radius: 10px;
+    
+}
+.button{
+    padding: 5px 10px 5px 10px;
+}
+.refresh{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+.dot{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.nav1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+.nav2{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.dashboard{
+    background-color: rgb(7, 7, 34);
+    color: white;
+    display: flex;
+    gap: 1000px;
+    margin-top:2px ;
+}
+.dear-user{
+  margin-top: 10px ; margin-left: 20px;
+  padding-top: 10px;
+
+}
+.dashboard-up{
+    display: flex;
+    flex-direction: column;
+    margin: 30px  0px 50px 20px;
+    gap: 10px;
+}
+.dashboard-down{
+    display: flex;
+    flex-direction: column;
+    margin: 0px  0px 50px 20px;
+    gap: 10px; 
+}
+.wallet{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+.referral{
+       height: 80px;
+    width: 80px;
+    border-radius: 50%;
+} 
+
+.balance-show{
+    margin: 30px  20px 0px 0px;
+}
+.referral-show{
+    margin: 150px 20px 10px 0px;
+}
+.card1{
+    display: flex;
+    justify-content: space-around;
+}
+.card-a{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.data{
+    text-align: center;
+    padding-top: 30px;
+}
+.card-b{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.tv{
+    text-align: center;
+    padding-top: 30px;
+}
+.card-c{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.airtime{
+    text-align: center;
+    padding-top: 30px;
+}
+.card-d{
+        width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.electricity{
+    text-align: center;
+    padding-top: 30px;
+}
+.card2{
+ display: flex;
+    justify-content: space-around;
+}
+.card-e{
+     width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.fund{
+    text-align: center;
+    padding-top: 30px; 
+}
+.card-f{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.withdraw{
+    text-align: center;
+    padding-top: 30px;
+}
+.card-g{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.education{
+
+}
+.card-h{
+    width: 200px;
+    border-radius: 20px;
+    padding: 30px 40px 20px 40px;
+    box-shadow: 5px 5px 10px grey;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.recharge{
+    
+}
+
+
+.marg{
+    margin-top: 90px;
+}
